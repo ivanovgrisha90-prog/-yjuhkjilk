@@ -1,0 +1,36 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:pillager": 5
+    },
+    "minecraft:picked_up": {
+      "minecraft:crossbow": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:crossbow": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 2498,
+      "minecraft:walk_one_cm": 1722,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 5,
+      "minecraft:play_time": 2498,
+      "minecraft:damage_dealt": 880,
+      "minecraft:jump": 18,
+      "minecraft:time_since_death": 2498,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 759,
+      "minecraft:total_world_time": 2525,
+      "minecraft:fly_one_cm": 6521,
+      "minecraft:crouch_one_cm": 55,
+      "minecraft:sneak_time": 22
+    },
+    "minecraft:used": {
+      "minecraft:pillager_spawn_egg": 5,
+      "minecraft:netherite_sword": 12,
+      "minecraft:ominous_bottle": 1,
+      "minecraft:oak_log": 21
+    }
+  },
+  "DataVersion": 4671
+}
